@@ -1,0 +1,19 @@
+School,Campus,Years collected,2006-2007,2007-2008,2008-2009,2009-2010,2010-2011,2011-2012,2012-2013,2013-2014,2014-2015,2015-2016,2016-2017,2017-2018,2018-2019,2019-2020,2020-2021,2021-2022,2022-2023,2023-2024,2024-2025,2025-2026,2026-2027,Notes
+Illinois,Urbana-Champaign,20,xls*,xls*,xls*,xls*,xls*,xls*,xls*,xls*,xls*,xls*,xls*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx,xlsx,xlsx,xlsx,,The university posts only 2022-23 on; 2006-07 to 2021-22 come from Internet Archive copies of the old dmi.illinois.edu files (.xls/.xlsx).
+Indiana,Bloomington,20,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,html,,Published as a web app; each year saved as one HTML page combining sections A-J.
+Iowa,Iowa City,20,xls,xls,xls,xls,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,2006-07 to 2009-10 are .xls.
+Maryland,College Park,19,,xls,xls,xls,xlsx,xlsx,xls,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,,Excel. No 2006-07 CDS on the site or in the Internet Archive (earliest is 2007-08).
+Michigan,Ann Arbor,20,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,
+Michigan State,East Lansing,20,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,2022-23 reuses the 2021-22 template header; data are Fall 2022.
+Minnesota,Twin Cities,20,xls,xls,xls,xls,xls,xls,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,Twin Cities campus only. 2006-07 to 2011-12 are .xls.
+Nebraska,Lincoln,20,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,html,html,,2024-25 and 2025-26 are web pages saved as HTML; 2006-07 to 2023-24 are PDFs from the Internet Archive (removed from the site). 2022-23 reuses a 2021-22 header; data are Fall 2022.
+Northwestern,Evanston,20,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,
+Ohio State,Columbus,20,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,Columbus only. 2006-07 to 2013-14 from Internet Archive copies of the old oaa.osu.edu files.
+Oregon,Eugene,20,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,
+Penn State,University Park,8,,,,pdf*,,,,,,,,,,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,University Park only. 2019-20 on from the site; 2009-10 from the Internet Archive. Other years were published as interactive factbook pages that the Archive did not capture.
+Purdue,West Lafayette,20,pdf*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,xlsx,,2006-07 to 2013-14 from the Internet Archive. From 2024-25 Purdue includes Indianapolis and Polytechnic Statewide.
+Rutgers,New Brunswick,17,pdf*,pdf*,,pdf*,,,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf,pdf,pdf,pdf,pdf,pdf,,"New Brunswick only. 2006-07 to 2019-20 from the Internet Archive; 2008-09, 2010-11 and 2011-12 were never captured."
+UCLA,Los Angeles,21,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf*,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,"2006-07 to 2016-17 from the Internet Archive (UCLA's ""CDS Fall YYYY"" files)."
+USC,Los Angeles,15,,,,,,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,,2011-12 on. The Internet Archive has no earlier USC CDS files.
+Washington,Seattle,15,,,pdf,pdf*,,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,xlsx*,,,xlsx,xlsx,xlsx,xlsx,pdf,pdf,,Seattle only. 2008-09 to 2017-18 (except 2010-11) from old UW file links and the Internet Archive. Not found anywhere: 2006-07, 2007-08, 2010-11, 2018-19, 2019-20 (UW's archived 2019 CDS page listed nothing after 2017-18).
+Wisconsin,Madison,20,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,pdf,xlsx,,Hosted on Box.
