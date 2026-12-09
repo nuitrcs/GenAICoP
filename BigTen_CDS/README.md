@@ -31,3 +31,40 @@ Collected 2026-12-08. 335 files across 18 schools: 254 from university websites 
 | USC (Los Angeles) | 15 | 2011-12 on. The Internet Archive has no earlier USC CDS files. |
 | Washington (Seattle) | 15 | Seattle only. 2008-09 to 2017-18 (except 2010-11) from old UW file links and the Internet Archive. Not found anywhere: 2006-07, 2007-08, 2010-11, 2018-19, 2019-20 (UW's archived 2019 CDS page listed nothing after 2017-18). |
 | Wisconsin (Madison) | 20 | Hosted on Box. |
+
+## Question ideas
+### Admissions (section C)
+
+- Selectivity: How have admit rates changed since 2006 (C1)? Which schools got more selective, and did any get less? Yield (enrolled ÷ admitted) shows which schools are winning students rather than just collecting applications.
+- Testing: Did the COVID-era move to test-optional (C8, C9) shift SAT/ACT ranges or the share of students submitting scores? Which schools went back to requiring tests, and did that change anything?
+- What counts in admissions (C7): Which factors (GPA, essays, demonstrated interest, legacy, first-generation status) moved between "very important" and "not considered" over time? Legacy and race are especially interesting before and after 2023.
+- Early action and waitlists (C21–C22, C2): Who adopted early action or early decision, and how big did waitlists get?
+
+### Cost and aid (sections G and H)
+
+- Price vs. aid: How did sticker price for in-state and out-of-state students grow compared with average need-based aid and the share of need met (H2)?
+- Debt (H4–H5): How did graduates' average debt and the share who borrowed change? Which schools brought debt down?
+- Merit aid (H2A): Which publics lean on non-need aid to recruit?
+
+### Who enrolls (sections B and F)
+
+- Out-of-state share (F1): Which flagships increasingly depend on non-resident tuition?
+- Diversity and Pell: How did enrollment by race/ethnicity (B2) and Pell share change across the 2010s and 2020s?
+- Size: Who grew enrollment fastest? Ohio State, Purdue and Michigan State are worth comparing with UCLA and Northwestern.
+
+### Outcomes and teaching (sections B and I)
+
+- Graduation and retention (B4–B22): How did six-year graduation and first-year retention change? Do the gaps between Pell and non-Pell students (reported since about 2017) shrink or widen?
+- Class size (I1–I3): How did student-to-faculty ratios and the share of tiny vs. huge classes change, especially at schools that grew?
+
+### Conference-level questions
+
+- The new members: Do UCLA, USC, Oregon and Washington (joined 2024) look different from the legacy Big Ten on selectivity, price or demographics? Did joining change their out-of-state applications?
+- Rutgers and Maryland: Did anything shift after they joined in 2014?
+- Public vs. private: How do Northwestern and USC compare with the publics?
+
+### Caveats
+
+- Formats vary: PDF, Excel and HTML. The first big job is pulling specific items into one table.
+- Definitions changed over time. Race categories changed around 2010, gender categories expanded in the 2020s, and Purdue changed its campus scope in 2024-25.
+- A few schools report only their main campus.
